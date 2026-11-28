@@ -1,134 +1,5 @@
 [
   {
-    "hari": "Minggu",
-    "tanggal": "28-11-2026",
-    "time": "17:00",
-    "sport": "Tennis",
-    "competition": "Davis Cup",
-    "title": "Davis Cup",
-    "home": "",
-    "away": "",
-    "channels": [
-      "Tennis Channel"
-    ],
-    "event_url": "https://www.wheresthematch.com/event/davis-cup/222542"
-  },
-  {
-    "hari": "Minggu",
-    "tanggal": "28-11-2026",
-    "time": "21:00",
-    "sport": "Football",
-    "competition": "Premier League",
-    "title": "Leeds United vs Coventry City",
-    "home": "Leeds United",
-    "away": "Coventry City",
-    "channels": [
-      "Not Televised"
-    ],
-    "event_url": "https://www.wheresthematch.com/match/leeds-united-vs-coventry-city/220482"
-  },
-  {
-    "hari": "Minggu",
-    "tanggal": "28-11-2026",
-    "time": "21:00",
-    "sport": "Football",
-    "competition": "Premier League",
-    "title": "Manchester United vs Brentford",
-    "home": "Manchester United",
-    "away": "Brentford",
-    "channels": [
-      "Not Televised"
-    ],
-    "event_url": "https://www.wheresthematch.com/match/manchester-united-vs-brentford/220483"
-  },
-  {
-    "hari": "Minggu",
-    "tanggal": "28-11-2026",
-    "time": "23:00",
-    "sport": "Football",
-    "competition": "Serie A",
-    "title": "Torino vs Lazio",
-    "home": "Torino",
-    "away": "Lazio",
-    "channels": [
-      "DAZN"
-    ],
-    "event_url": "https://www.wheresthematch.com/match/torino-vs-lazio/217911"
-  },
-  {
-    "hari": "Minggu",
-    "tanggal": "28-11-2026",
-    "time": "23:30",
-    "sport": "Football",
-    "competition": "Premier League",
-    "title": "Ipswich Town vs Aston Villa",
-    "home": "Ipswich Town",
-    "away": "Aston Villa",
-    "channels": [
-      "Sky Sports Main Event",
-      "Sky Sports Premier League",
-      "Sky Sports Ultra HDR"
-    ],
-    "event_url": "https://www.wheresthematch.com/match/ipswich-town-vs-aston-villa/217574"
-  },
-  {
-    "hari": "Minggu",
-    "tanggal": "28-11-2026",
-    "time": "23:30",
-    "sport": "Football",
-    "competition": "La Liga",
-    "title": "Elche vs Atletico Madrid",
-    "home": "Elche",
-    "away": "Atletico Madrid",
-    "channels": [
-      "Premier Sports 2"
-    ],
-    "event_url": "https://www.wheresthematch.com/match/elche-vs-atletico-madrid/221181"
-  },
-  {
-    "hari": "Minggu",
-    "tanggal": "29-11-2026",
-    "time": "01:45",
-    "sport": "Football",
-    "competition": "Ligue 1",
-    "title": "Paris Saint Germain vs Lorient",
-    "home": "Paris Saint Germain",
-    "away": "Lorient",
-    "channels": [
-      "Amazon Prime Video PPV",
-      "Ligue 1+"
-    ],
-    "event_url": "https://www.wheresthematch.com/match/paris-saint-germain-vs-lorient/216049"
-  },
-  {
-    "hari": "Minggu",
-    "tanggal": "29-11-2026",
-    "time": "01:45",
-    "sport": "Football",
-    "competition": "Serie A",
-    "title": "Inter Milan vs Genoa",
-    "home": "Inter Milan",
-    "away": "Genoa",
-    "channels": [
-      "DAZN"
-    ],
-    "event_url": "https://www.wheresthematch.com/match/inter-milan-vs-genoa/217912"
-  },
-  {
-    "hari": "Minggu",
-    "tanggal": "29-11-2026",
-    "time": "02:00",
-    "sport": "Football",
-    "competition": "La Liga",
-    "title": "Real Madrid vs Deportivo Alaves",
-    "home": "Real Madrid",
-    "away": "Deportivo Alaves",
-    "channels": [
-      "Disney+"
-    ],
-    "event_url": "https://www.wheresthematch.com/match/real-madrid-vs-deportivo-alaves/221182"
-  },
-  {
     "hari": "Senin",
     "tanggal": "29-11-2026",
     "time": "18:00",
@@ -322,5 +193,35 @@
       "HBO Max"
     ],
     "event_url": "https://www.wheresthematch.com/match/como-vs-juventus/217916"
+  },
+  {
+    "hari": "Selasa",
+    "tanggal": "30-11-2026",
+    "time": "23:30",
+    "sport": "Football",
+    "competition": "Serie A",
+    "title": "Lecce vs Atalanta",
+    "home": "Lecce",
+    "away": "Atalanta",
+    "channels": [
+      "DAZN"
+    ],
+    "event_url": "https://www.wheresthematch.com/match/lecce-vs-atalanta/217917"
+  },
+  {
+    "hari": "Selasa",
+    "tanggal": "01-12-2026",
+    "time": "01:45",
+    "sport": "Football",
+    "competition": "Serie A",
+    "title": "Cagliari vs AC Milan",
+    "home": "Cagliari",
+    "away": "AC Milan",
+    "channels": [
+      "DAZN",
+      "TNT Sports 1",
+      "HBO Max"
+    ],
+    "event_url": "https://www.wheresthematch.com/match/cagliari-vs-ac-milan/217918"
   }
 ]
