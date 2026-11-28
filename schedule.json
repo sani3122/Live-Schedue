@@ -1,169 +1,9 @@
 {
-  "updated": "2026-11-28 09:48 VN",
+  "updated": "2026-11-29 02:05 VN",
   "days": {
-    "20261128": {
-      "date": "Saturday, 28/11",
+    "20261129": {
+      "date": "Sunday, 29/11",
       "games": [
-        {
-          "league": "Bundesliga",
-          "match": "Hamburger SV - Bayern München",
-          "kick_utc": 1795876200,
-          "time": "28/11 09:30 PM",
-          "tv_channels": [
-            {
-              "country": "LiveSportsOnTV",
-              "channels": [
-                "Peacock ES",
-                "NBC Universo",
-                "Telemundo",
-                "Fandango",
-                "DAZN Canada",
-                "Show more"
-              ]
-            }
-          ],
-          "source": "livesportsontv"
-        },
-        {
-          "league": "Premier League",
-          "match": "Leeds United vs Coventry City",
-          "kick_utc": 1795874400,
-          "time": "28/11 09:00 PM",
-          "tv_channels": [
-            {
-              "country": "Wheresthematch",
-              "channels": [
-                "Not Televised"
-              ]
-            }
-          ],
-          "source": "wheresthematch"
-        },
-        {
-          "league": "Premier League",
-          "match": "Leeds United - Coventry City",
-          "kick_utc": 1795878000,
-          "time": "28/11 10:00 PM",
-          "tv_channels": [
-            {
-              "country": "LiveSportsOnTV",
-              "channels": [
-                "NBC Universo",
-                "DAZN Canada",
-                "USA Network"
-              ]
-            },
-            {
-              "country": "Hubsport",
-              "channels": [
-                "Dazn 4 Portugal"
-              ]
-            },
-            {
-              "country": "NowTV",
-              "channels": [
-                "Now Sports Premier League 2",
-                "Hub Premier 2"
-              ]
-            }
-          ],
-          "source": "livesportsontv"
-        },
-        {
-          "league": "Premier League",
-          "match": "Manchester United vs Brentford",
-          "kick_utc": 1795874400,
-          "time": "28/11 09:00 PM",
-          "tv_channels": [
-            {
-              "country": "Wheresthematch",
-              "channels": [
-                "Not Televised"
-              ]
-            }
-          ],
-          "source": "wheresthematch"
-        },
-        {
-          "league": "Premier League",
-          "match": "Manchester United vs Brentford",
-          "kick_utc": 1795878000,
-          "time": "28/11 10:00 PM",
-          "tv_channels": [
-            {
-              "country": "Hubsport",
-              "channels": [
-                "Dazn 1 Portugal"
-              ]
-            },
-            {
-              "country": "LiveSportsOnTV",
-              "channels": [
-                "Peacock",
-                "NBCS Network",
-                "DAZN Canada"
-              ]
-            },
-            {
-              "country": "NowTV",
-              "channels": [
-                "Hub Premier 1 & 3",
-                "Now Sports Premier League 1",
-                "Now Sports 1",
-                "Now Sports Premier League TV"
-              ]
-            }
-          ],
-          "source": "hubsport"
-        },
-        {
-          "league": "Serie A",
-          "match": "Torino vs Lazio",
-          "kick_utc": 1795881600,
-          "time": "28/11 11:00 PM",
-          "tv_channels": [
-            {
-              "country": "Wheresthematch",
-              "channels": [
-                "DAZN"
-              ]
-            }
-          ],
-          "source": "wheresthematch"
-        },
-        {
-          "league": "Serie A",
-          "match": "Torino - Lazio",
-          "kick_utc": 1795885200,
-          "time": "29/11 12:00 AM",
-          "tv_channels": [
-            {
-              "country": "LiveSportsOnTV",
-              "channels": [
-                "Paramount+",
-                "DAZN Canada"
-              ]
-            }
-          ],
-          "source": "livesportsontv"
-        },
-        {
-          "league": "Premier League",
-          "match": "Ipswich Town vs Aston Villa",
-          "kick_utc": 1795883400,
-          "time": "28/11 11:30 PM",
-          "tv_channels": [
-            {
-              "country": "Wheresthematch",
-              "channels": [
-                "Sky Sports Premier League",
-                "Sky Sports Main Event",
-                "Sky Sports Ultra HDR"
-              ]
-            }
-          ],
-          "source": "wheresthematch"
-        },
         {
           "league": "Premier League",
           "match": "Ipswich Town vs Aston Villa",
@@ -179,37 +19,83 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "NBC Universo",
-                "Telemundo",
+                "DAZN Portugal",
                 "DAZN Canada",
-                "USA Network"
+                "Cytavision Sports 3 HD",
+                "Canal+ Live 6 France HD",
+                "Diema Sport 2 HD",
+                "TSN Malta 2 HD",
+                "V Sport Premier League 2 HD",
+                "V Sport Premium HD",
+                "Sky Go UK",
+                "SuperSport 3 Albania HD",
+                "VOYO Pro TV Romania",
+                "Telemundo USA",
+                "beIN Connect MENA",
+                "Fast Sports TV Armenia",
+                "Setanta Sports Ukraine HD",
+                "Nova Sports Premier League HD",
+                "Sky Sports Main Event HD",
+                "ViaPlay Norge HD",
+                "Arena Sport 1 BiH HD",
+                "SuperSport MáXimo 2A HD",
+                "Setanta Sports 1 Georgia HD",
+                "Canal+ Sport 3 Afrique HD",
+                "Premier Sports 2 Mongolia HD",
+                "Cytavision Sports PPV 3 HD",
+                "Canal+ Foot HD",
+                "DAZN 1 Espana HD",
+                "Arena M2 Premium MKD HD",
+                "Setanta Sports 1 Eurasia HD",
+                "Canal+ Sport Cesko HD",
+                "DAZN 1 Portugal HD",
+                "Arena Premium 2 Srbija HD",
+                "Premier League+",
+                "USA Network",
+                "beIN Sports MENA 1 HD",
+                "Play Sports 1 Belgium",
+                "ViaPlay Danmark HD",
+                "ESPN 4 Brazil HD",
+                "USA Network HD",
+                "beIN Connect Türkiye",
+                "Sky UK Ultra HD 1",
+                "beIN Sports Türkiye 3 HD",
+                "Arena Sport 1 Slovenija HD",
+                "Spíler 1 TV Hungary HD",
+                "ViaPlay Sverige HD",
+                "DAZN España",
+                "SuperSport Premier League HD",
+                "ViaPlay 2 Urheilu HD",
+                "Arena Sport 1 Hrvatska HD",
+                "beIN Sports MENA English 1 HD",
+                "Coupang Play OTT",
+                "Hub Premier 1 HD",
+                "NBC Universo USA",
+                "Sky Sport Premier League DE HD",
+                "Sky Sports Premier League HD",
+                "ViaPlay Nederland HD",
+                "Sky Sport 8 NZ HD",
+                "Sky Sport Max Italia HD",
+                "Sky Sports Main Event UHD",
+                "ViaPlay Suomi HD",
+                "Canal+ Extra 1 Polska HD",
+                "DAZN 1 Bar Espana",
+                "NBC Universo",
+                "Astro Premier League 2 HD",
+                "Monomax Streaming",
+                "TV3 MAX Dansk HD"
               ]
             },
             {
               "country": "NowTV",
               "channels": [
-                "Now Sports Premier League 1",
                 "Hub Premier 1",
+                "Now Sports Premier League 1",
                 "Now Sports Premier League TV"
               ]
             }
           ],
           "source": "hubsport"
-        },
-        {
-          "league": "La Liga",
-          "match": "Elche vs Atletico Madrid",
-          "kick_utc": 1795883400,
-          "time": "28/11 11:30 PM",
-          "tv_channels": [
-            {
-              "country": "Wheresthematch",
-              "channels": [
-                "Premier Sports 2"
-              ]
-            }
-          ],
-          "source": "wheresthematch"
         },
         {
           "league": "La Liga",
@@ -220,30 +106,14 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "TSN+",
-                "ESPN Unlimited",
                 "Fubo Sports",
-                "ESPN Select"
+                "ESPN Select",
+                "ESPN Unlimited",
+                "TSN+"
               ]
             }
           ],
           "source": "livesportsontv"
-        },
-        {
-          "league": "Ligue 1",
-          "match": "Paris Saint Germain vs Lorient",
-          "kick_utc": 1795891500,
-          "time": "29/11 01:45 AM",
-          "tv_channels": [
-            {
-              "country": "Wheresthematch",
-              "channels": [
-                "Amazon Prime Video PPV",
-                "Ligue 1+"
-              ]
-            }
-          ],
-          "source": "wheresthematch"
         },
         {
           "league": "Ligue 1",
@@ -258,6 +128,117 @@
                 "beIN Canada Espanol",
                 "beIN SPORTS 4"
               ]
+            },
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Ligue1+ 3 France",
+                "TV3 MAX Denmark",
+                "beIN Sports English 2",
+                "Arena 4 Premium Serbia",
+                "beIN SPORTS en Español",
+                "V Sport Premium",
+                "Diema Sport 3 Bulgaria",
+                "beIN Sports HD 3",
+                "Backup Stream",
+                "Arena Sport 3 Croatia",
+                "Eleven Sports 3 Poland",
+                "Event SD Stream",
+                "5Plus Israel",
+                "Sport TV4 Portugal"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Serie A",
+          "match": "Inter Milan vs Genoa",
+          "kick_utc": 1795895100,
+          "time": "29/11 02:45 AM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Peacock Premium USA",
+                "Cytavision Sports 4 HD",
+                "Telemundo USA",
+                "Sky Sport Italia 4K UHD",
+                "MAX Sport 3 Bulgaria HD",
+                "Polsat Sport Premium 2 HD",
+                "Digi Sport 3 Romania",
+                "DAZN Belgium",
+                "S Sport 2 Türkiye HD",
+                "Sky Sport 251 Italia HD",
+                "TV2 Sport X Dansk HD",
+                "ART Motion Sport 1 HD",
+                "S Sport+ Streaming",
+                "TSN Malta 3 HD",
+                "TV4 Fotboll HD",
+                "Eleven Sports 2 Polska HD",
+                "DAZN Ireland",
+                "Astro Football HD",
+                "MTV Katsomon+",
+                "Sport 1 Czechia HD",
+                "Arena M2 Premium MKD HD",
+                "TV2 Play Danmark",
+                "Prima Sport RO 3 HD",
+                "TV4 Play Sverige",
+                "Persiana Sports 3 HD",
+                "DAZN Italia",
+                "Arena Premium 2 Srbija HD",
+                "Arena Premium 2 BiH HD",
+                "MATCH! Futbol 1 HD",
+                "DAZN Great Britain",
+                "DAZN France",
+                "ESPN 4 Brazil HD",
+                "QazSport HD",
+                "Magenta Hellas Sport 1 HD",
+                "Sky Sport Uno Italia HD",
+                "Sport TV7 Portugal HD",
+                "Sport TV Belarus",
+                "Sky Sport Calcio HD",
+                "SuperSport MáXimo 360",
+                "Arena Sport 1 Slovenija HD",
+                "Ziggo Sport 2",
+                "DAZN España",
+                "MTV Urheilu 1 Suomi HD",
+                "Arena Sport 1 Hrvatska HD",
+                "DAZN Deutsch",
+                "VG+ Sport Norge",
+                "Paramount+ USA",
+                "Megogo Futbol 3",
+                "SuperSport Football HD",
+                "Tring Sport 1 HD"
+              ]
+            },
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Sky Sport 251 IT",
+                "Sport 1 CZ",
+                "Digi Sport 3 Romania",
+                "Event SD Stream",
+                "Paramount+",
+                "Polsat Sport Premium 2 Poland",
+                "Cytavision Sports 4 Cyprus",
+                "TV4 Fotball",
+                "DAZN Italia",
+                "TV2 Sport X Denmark",
+                "Telemundo",
+                "Sky Sport Calcio IT",
+                "SuperSport Football",
+                "Sky Sport Uno IT",
+                "Prima Sport 3 Romania",
+                "Match! Football 1 Russia",
+                "Ziggo Sport 2 NL",
+                "Astro Football",
+                "MAX Sport 3 Bulgaria",
+                "Arena Sport 1 Croatia",
+                "Backup Stream",
+                "MagentaSport 1 Greece",
+                "Arena 2 Premium Serbia"
+              ]
             }
           ],
           "source": "livesportsontv"
@@ -271,22 +252,913 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "Fubo Sports",
                 "ESPN Select",
-                "ESPN Unlimited",
+                "Show more",
+                "Fubo Sports",
                 "ESPN Deportes",
                 "TSN+",
-                "Show more"
+                "ESPN Unlimited"
+              ]
+            },
+            {
+              "country": "Daddylive",
+              "channels": [
+                "beIN Sports English 1",
+                "ESPN Deportes",
+                "SuperSport LaLiga",
+                "Ziggo Sport NL",
+                "Event SD Stream",
+                "MAX Sport 4 Bulgaria",
+                "TSN 1",
+                "ESPN+ USA",
+                "Match TV Russia",
+                "DAZN Eleven 1 Portugal",
+                "beIN Sports 2 Malaysia",
+                "MagentaSport 3 League Greece",
+                "M+ LALIGA TV",
+                "Canal+ Sport 6 Poland",
+                "Sportklub 1 Croatia",
+                "Match! Football 2 Russia",
+                "Arena 1 Premium Serbia",
+                "beIN Sports HD 1",
+                "ZONA DAZN Italy",
+                "Backup Stream",
+                "Prima Sport 2 Romania",
+                "Digi Sport 2 Romania"
               ]
             }
           ],
           "source": "livesportsontv"
         },
         {
+          "league": "La Liga",
+          "match": "Real Madrid vs Alavés",
+          "kick_utc": 1795896000,
+          "time": "29/11 03:00 AM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Arena M1 Premium MKD HD",
+                "Arena Premium 1 Srbija HD",
+                "Arena Premium 1 Srbija HD",
+                "Arena Premium 3 BiH HD",
+                "ART Motion Sport 2 HD",
+                "beIN Sports 2 HD",
+                "beIN Sports Australia 2 HD",
+                "beIN Sports MENA 1 HD",
+                "beIN Sports MENA 1 HD",
+                "beIN Sports MENA English 1 HD",
+                "beIN Sports MENA French 1 HD",
+                "Canal+ Sport 3 Afrique HD",
+                "Canal+ Sport 3 Afrique HD",
+                "Canal+ Sport 3 Afrique HD",
+                "Canal+ Sport 6 Polska HD",
+                "Cytavision Sports 4K 1 UHD",
+                "Cytavision Sports 8 HD",
+                "DAZN 1 Belgium",
+                "DAZN 1 Italia HD",
+                "DAZN 1 Portugal HD",
+                "DAZN 2 Bar Deutsch HD",
+                "DAZN Belgium",
+                "DAZN Deutsch",
+                "DAZN France",
+                "DAZN Italia",
+                "DAZN Japan",
+                "DAZN Portugal",
+                "Digi 4K UHD",
+                "Digi Sport 2 Romania HD",
+                "Digi Sport 2 Romania HD",
+                "Disney+ Danmark",
+                "Disney+ Suomi",
+                "Disney+ Sverige",
+                "Disney+ UK",
+                "ESPN+ USA",
+                "Fast Sports",
+                "GEM Sport 1 HD",
+                "Go3 Sport 1 Baltic HD",
+                "Idman TV HD",
+                "LaLiga TV Bar HD",
+                "LaLiga TV Bar HD",
+                "M+ LaLiga HD",
+                "M+ LaLiga HD",
+                "M+ LaLiga HDR",
+                "Magenta Hellas Sport 3 League",
+                "Magenta Hellas Sport 3 League",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MATCH! Russia HD",
+                "MAX Sport 4 Bulgaria HD",
+                "MAX Sport 4 Bulgaria HD",
+                "MAX Sport 4 Bulgaria HD",
+                "MAX Sport 4 Bulgaria HD",
+                "MAX Sport 4 Bulgaria HD",
+                "MAX Sport 4 Bulgaria HD",
+                "Megogo Futbol 1",
+                "Nova Sport 3 Czech HD",
+                "Nova Sport 3 Czech HD",
+                "Persiana Sport HD",
+                "Persiana Sport HD",
+                "Persiana Sport HD",
+                "Prima Sport RO 2 HD",
+                "Prima Sport RO 2 HD",
+                "Prima Sport RO 2 HD",
+                "Prima Sport RO 2 HD",
+                "S Sport 1 Türkiye HD",
+                "S Sport+ Streaming",
+                "Setanta Sports 1 Baltic",
+                "Setanta Sports 2 Eurasia HD",
+                "Setanta Sports 2 Eurasia HD",
+                "Setanta Sports 2 Eurasia HD",
+                "Sport TV Azerbaijan",
+                "SportKlub 1 Hrvatska HD",
+                "SportKlub 2 Slovenija",
+                "Spíler 2 TV Hungary HD",
+                "Spíler 2 TV Hungary HD",
+                "Spíler 2 TV Hungary HD",
+                "Spíler 2 TV Hungary HD",
+                "ST Sports Life",
+                "ST Sports Life",
+                "ST Sports Life",
+                "ST Sports Premium HD",
+                "ST Sports Premium HD",
+                "ST Sports Premium HD",
+                "ST Sports Premium HD",
+                "ST Sports Premium HD",
+                "ST Sports Premium HD",
+                "SuperSport 2 Albania HD",
+                "SuperSport LaLiga HD",
+                "SuperSport LaLiga HD",
+                "SuperSport MáXimo 1 HD",
+                "SuperSport MáXimo 1 HD",
+                "SuperSport MáXimo 3A HD",
+                "TSN Malta 4 HD",
+                "TV2 Play Norge",
+                "TV2 Sport Premium HD",
+                "TV2 Sport Premium HD",
+                "ViaPlay Norge HD",
+                "Ziggo Sport 1 HD",
+                "Zor TV Uzbekistan",
+                "Zor TV Uzbekistan"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Everton - Liverpool FC",
+          "kick_utc": 1795953600,
+          "time": "29/11 07:00 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "NBC Universo",
+                "USA Network",
+                "DAZN Canada"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Everton vs Liverpool",
+          "kick_utc": 1795950000,
+          "time": "29/11 06:00 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "HBO Max",
+                "TNT Sports 1",
+                "TNT Sports Ultimate"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "Everton vs Liverpool",
+          "kick_utc": 1795953600,
+          "time": "29/11 07:00 PM",
+          "tv_channels": [
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Dazn 1 Portugal"
+              ]
+            },
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "DAZN Portugal",
+                "DAZN Canada",
+                "Cytavision Sports 3 HD",
+                "Diema Sport 2 HD",
+                "TSN Malta 2 HD",
+                "VOYO Pro TV Romania",
+                "Sport TV Azerbaijan",
+                "beIN Connect MENA",
+                "Sky Sport Italia 4K UHD",
+                "Setanta Sports Ukraine HD",
+                "Nova Sports Premier League HD",
+                "ViaPlay Norge HD",
+                "Arena Premium 1 BiH HD",
+                "HBO Max",
+                "Canal+ Sport 3 Afrique HD",
+                "Premier Sports 2 Mongolia HD",
+                "Cytavision Sports PPV 3 HD",
+                "ESPN 1 Brazil HD",
+                "Sky Sport Deutsch UHD",
+                "DAZN 1 Espana HD",
+                "TNT Sports Ultimate UHD",
+                "Setanta Sports 1 Eurasia HD",
+                "Canal+ Sport Cesko HD",
+                "TNT Sports 1 HD",
+                "DAZN 1 Portugal HD",
+                "Arena Premium 1 Srbija HD",
+                "Premier League+",
+                "NOW Sports HK 1 4K",
+                "beIN Sports MENA 1 HD",
+                "Canal+ Live 1 France HD",
+                "Play Sports 1 Belgium",
+                "Prime Video Sverige",
+                "SÝN Sport 1 Ísland HD",
+                "beIN Connect Türkiye",
+                "TNT Sports Digital Exclusive",
+                "beIN MENA 4K UHD",
+                "Sky Sport Arena Italia HD",
+                "Arena Sport 1 Slovenija HD",
+                "Spíler 1 TV Hungary HD",
+                "DAZN España",
+                "SuperSport Premier League HD",
+                "Arena M1 Premium MKD HD",
+                "Prime Video Dansk",
+                "Idman TV HD",
+                "Astro Sports UHD",
+                "Arena Sport 1 Hrvatska HD",
+                "beIN Sports MENA English 1 HD",
+                "Coupang Play OTT",
+                "Hub Premier 1 HD",
+                "Sky Sport Premier League DE HD",
+                "ViaPlay Nederland HD",
+                "Cytavision Sports 4K 1 UHD",
+                "Sky Sport 8 NZ HD",
+                "ViaPlay Suomi HD",
+                "DAZN 1 Bar Espana",
+                "Monomax Streaming"
+              ]
+            },
+            {
+              "country": "NowTV",
+              "channels": [
+                "Hub Premier 1",
+                "Now Sports 4K 1",
+                "Now Sports Premier League 1",
+                "Now Sports Premier League TV"
+              ]
+            }
+          ],
+          "source": "hubsport"
+        },
+        {
           "league": "Serie A",
-          "match": "Inter Milan vs Genoa",
-          "kick_utc": 1795891500,
-          "time": "29/11 01:45 AM",
+          "match": "Sassuolo vs Napoli",
+          "kick_utc": 1795957200,
+          "time": "29/11 08:00 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "BBC Sport Website",
+                "DAZN",
+                "BBC Alba",
+                "DAZN YouTube",
+                "BBC iPlayer"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Serie A",
+          "match": "Sassuolo - Napoli",
+          "kick_utc": 1795960800,
+          "time": "29/11 09:00 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "DAZN Canada",
+                "Peacock Premium USA",
+                "BBC iPlayer 4K",
+                "Cytavision Sports 4 HD",
+                "MAX Sport 3 Bulgaria HD",
+                "Digi Sport 3 Romania",
+                "Megogo Futbol 2",
+                "M+ Liga de Campeones HD",
+                "DAZN Belgium",
+                "S Sport 2 Türkiye HD",
+                "S Sport+ Streaming",
+                "TSN Malta 3 HD",
+                "Eleven Sports 2 Polska HD",
+                "DAZN Ireland",
+                "Orange Fútbol 3 HD",
+                "Paramount+",
+                "MTV Katsomon+",
+                "Arena Sport 2 Slovenija HD",
+                "DAZN 2 Bar Deutsch HD",
+                "Arena M2 Premium MKD HD",
+                "CBSSN",
+                "Sport 1 Czechia HD",
+                "DAZN 1 Italia HD",
+                "BBC iPlayer",
+                "TV2 Play Danmark",
+                "TV4 Play Sverige",
+                "DAZN Italia",
+                "Arena Premium 2 Srbija HD",
+                "Arena Premium 2 BiH HD",
+                "MATCH! Futbol 1 HD",
+                "DAZN Great Britain",
+                "DAZN France",
+                "M+ #Vamos Bar 1",
+                "Ziggo Sport 5",
+                "BBC Alba HD",
+                "Magenta Hellas Sport 1 HD",
+                "Fubo Sports",
+                "beIN Sports Australia 3 HD",
+                "M+ Vamos 1 España HD",
+                "DAZN España",
+                "Sport TV2 Portugal HD",
+                "ART Motion Sport 2 HD",
+                "Prima Sport RO 2 HD",
+                "DAZN Deutsch",
+                "BBC Sport Website",
+                "Paramount+ USA",
+                "Arena Sport 4 Hrvatska HD",
+                "VG+ Sport Norge",
+                "SuperSport Football HD",
+                "Tring Sport 1 HD",
+                "Digi Sport"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Ligue 1",
+          "match": "Auxerre - Olympique Marseille",
+          "kick_utc": 1795960800,
+          "time": "29/11 09:00 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "beIN USA",
+                "beIN USA Espanol",
+                "beIN Canada",
+                "beIN Canada Espanol"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Ligue 1",
+          "match": "Auxerre vs Marseille",
+          "kick_utc": 1795957200,
+          "time": "29/11 08:00 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Amazon Prime Video PPV",
+                "Ligue 1+"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Ligue 1",
+          "match": "Auxerre vs Marseille",
+          "kick_utc": 1795960800,
+          "time": "29/11 09:00 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Arena Sport 9 Srbija HD",
+                "ART Motion Sport 5 HD",
+                "Cablenet Sports 2 HD",
+                "Arena Sport 4 BiH HD",
+                "beIN Sports MENA 9 HD",
+                "Eleven Sports 3 Polska HD",
+                "Megogo Futbol 3",
+                "Sport TV3 Portugal HD",
+                "ViaPlay Danmark HD",
+                "ViaPlay Nederland HD",
+                "SuperSport Africa HD",
+                "ViaPlay Suomi HD",
+                "ViaPlay Sverige HD",
+                "Arena Sport 2 Hrvatska HD",
+                "Ligue 1+",
+                "DAZN 2 Belgium",
+                "ViaPlay Norge HD",
+                "Nova Sport 6 Czech HD"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "kick_utc": 1795961100,
+          "time": "29/11 09:05 PM",
+          "tv_channels": [
+            {
+              "country": "NowTV",
+              "channels": [
+                "Now Sports Premier League 2"
+              ]
+            },
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "USA Network",
+                "DAZN Canada",
+                "NBC Universo"
+              ]
+            }
+          ],
+          "source": "nowtv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Crystal Palace vs Hull City",
+          "kick_utc": 1795957500,
+          "time": "29/11 08:05 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Sky Sports Cricket"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "Crystal Palace - Hull City",
+          "kick_utc": 1795961100,
+          "time": "29/11 09:05 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "DAZN Portugal",
+                "DAZN Canada",
+                "VOYO Pro TV Romania",
+                "Sky Go UK",
+                "beIN Connect MENA",
+                "Arena Sport 3 Slovenija HD",
+                "V Sport Extra Sverige HD",
+                "Canal+ Sport 7 Czech HD",
+                "Sky Sports Cricket HD",
+                "NBCSN Extra",
+                "Arena Sport 1 BiH HD",
+                "ViaPlay Norge HD",
+                "Peacock",
+                "Arena Sport 8 Srbija HD",
+                "TSN Malta 6 HD",
+                "Premier League+",
+                "Sky Sport Select NZ HD",
+                "ViaPlay Danmark HD",
+                "beIN Connect Türkiye",
+                "Canal+ Live 5 France HD",
+                "SÝN Sport 3 Ísland HD",
+                "DAZN España",
+                "ViaPlay Sverige HD",
+                "Arena Sport 1 Hrvatska HD",
+                "Coupang Play OTT",
+                "beIN Sports MENA 4 HD",
+                "DAZN 4 Espana HD",
+                "Premier Sports 4 Mongolia HD",
+                "ViaPlay Nederland HD",
+                "Hub Premier 4 HD",
+                "ViaPlay Suomi HD",
+                "Monomax Streaming",
+                "TV3 MAX Dansk HD"
+              ]
+            },
+            {
+              "country": "NowTV",
+              "channels": [
+                "Now Sports Premier League 4",
+                "Hub Premier 4"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Fulham - AFC Bournemouth",
+          "kick_utc": 1795961100,
+          "time": "29/11 09:05 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Peacock",
+                "NBCSN Extra",
+                "DAZN Canada"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Brighton H.A. vs Newcastle United",
+          "kick_utc": 1795961100,
+          "time": "29/11 09:05 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Arena Premium 1 BiH HD",
+                "Arena Premium 1 Slovenija",
+                "Arena Premium 4 Srbija HD",
+                "Arena Sport 3 Hrvatska HD",
+                "beIN Connect MENA",
+                "beIN Connect Türkiye",
+                "beIN Sports MENA 5 HD",
+                "beIN Sports MENA 5 HD",
+                "beIN Sports MENA English 1 HD",
+                "Canal+ Live 2 France HD",
+                "Canal+ Sport 8 Czech HD",
+                "Coupang Play OTT",
+                "Cytavision Sports 5 HD",
+                "DAZN 2 Bar Espana",
+                "DAZN 2 Espana HD",
+                "DAZN 2 Espana HD",
+                "DAZN 3 Portugal HD",
+                "DAZN Canada",
+                "DAZN España",
+                "DAZN Portugal",
+                "Diema Sport 2 HD",
+                "Diema Sport 2 HD",
+                "Diema Sport 2 HD",
+                "Hub Premier 2 HD",
+                "Idman TV HD",
+                "Monomax Streaming",
+                "Play Sports 2 Belgium",
+                "Premier League+",
+                "Premier Sports 2 Mongolia HD",
+                "Premier Sports 2 Mongolia HD",
+                "Setanta Sports 1 Eurasia HD",
+                "Setanta Sports 1 Eurasia HD",
+                "Setanta Sports 1 Eurasia HD",
+                "Sky Go UK",
+                "Sky Sport 6 NZ HD",
+                "Sky Sports Premier League HD",
+                "Sky Sports Premier League HD",
+                "Sky Sports Premier League HD",
+                "Sky Sports Premier League HD",
+                "SuperSport Football Plus HD",
+                "SuperSport Football Plus HD",
+                "SuperSport MáXimo 1 HD",
+                "SuperSport MáXimo 1 HD",
+                "SÝN Sport 2 Ísland HD",
+                "TSN Malta 2 HD",
+                "V Sport 1 Sverige HD",
+                "ViaPlay Danmark HD",
+                "ViaPlay Nederland HD",
+                "ViaPlay Norge HD",
+                "ViaPlay Suomi HD",
+                "ViaPlay Sverige HD",
+                "ViaPlay TV Nederland HD",
+                "VOYO Pro TV Romania"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Fulham vs Bournemouth",
+          "kick_utc": 1795961100,
+          "time": "29/11 09:05 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "DAZN Portugal",
+                "DAZN Canada",
+                "SuperSport Action HD",
+                "VOYO Pro TV Romania",
+                "Nova Sports 5 Hellas HD",
+                "Sky Go UK",
+                "TSN Malta 7 HD",
+                "Sky Sports+",
+                "beIN Connect MENA",
+                "ViaPlay Norge HD",
+                "SÝN Sport 5 Ísland HD",
+                "Arena Sport 7 Hrvatska HD",
+                "DAZN 1 Espana HD",
+                "Sky Sports+ TV HD",
+                "Premier League+",
+                "Canal+ Live 4 France HD",
+                "ViaPlay Danmark HD",
+                "ESPN 4 Brazil HD",
+                "beIN Connect Türkiye",
+                "Hub Premier 3 HD",
+                "Spíler 1 TV Hungary HD",
+                "ViaPlay Sverige HD",
+                "DAZN España",
+                "Coupang Play OTT",
+                "ViaPlay Nederland HD",
+                "Sky Sport 7 NZ HD",
+                "beIN Sports MENA 6 HD",
+                "ViaPlay Suomi HD",
+                "DAZN 1 Bar Espana",
+                "Monomax Streaming",
+                "Arena Sport 1 Srbija HD",
+                "Premier Sports 3 Mongolia HD"
+              ]
+            },
+            {
+              "country": "NowTV",
+              "channels": [
+                "Now Sports Premier League 3",
+                "Hub Premier 3"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "La Liga",
+          "match": "Deportivo La Coruña - FC Barcelona",
+          "kick_utc": 1795965300,
+          "time": "29/11 10:15 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Fubo Sports",
+                "ESPN Select",
+                "ESPN Unlimited",
+                "ESPN Deportes",
+                "TSN+"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "La Liga",
+          "match": "Deportivo A Coruña vs Barcelona",
+          "kick_utc": 1795965300,
+          "time": "29/11 10:15 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Arena M3 Premium MKD HD",
+                "Arena Premium 3 BiH HD",
+                "Arena Premium 3 Srbija HD",
+                "Arena Premium 3 Srbija HD",
+                "ART Motion Sport 3 HD",
+                "beIN Sports MENA 2 HD",
+                "beIN Sports MENA 2 HD",
+                "beIN Sports MENA French 1 HD",
+                "Canal+ Sport 1 Polska HD",
+                "Canal+ Sport 5 Afrique",
+                "Canal+ Sport 5 Afrique",
+                "Canal+ Sport 6 Polska HD",
+                "Cytavision Sports 4K 2 UHD",
+                "Cytavision Sports 6 HD",
+                "DAZN 1 Belgium",
+                "DAZN 2 Portugal HD",
+                "DAZN Belgium",
+                "DAZN Deutsch",
+                "DAZN España",
+                "DAZN France",
+                "DAZN Italia",
+                "DAZN Japan",
+                "DAZN LaLiga HD",
+                "DAZN LaLiga HD",
+                "DAZN Portugal",
+                "Digi 4K UHD",
+                "Digi Sport 1 Romania HD",
+                "Digi Sport 1 Romania HD",
+                "Disney+ Danmark",
+                "Disney+ Suomi",
+                "Disney+ Sverige",
+                "ESPN+ USA",
+                "Fast Sports",
+                "LaLiga TV Bar HD",
+                "LaLiga TV Bar HD",
+                "Magenta Hellas Sport 4 League",
+                "Magenta Hellas Sport 4 League",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Futbol 2 HD",
+                "MATCH! Futbol 2 HD",
+                "MAX Sport 4 Bulgaria HD",
+                "MAX Sport 4 Bulgaria HD",
+                "MAX Sport 4 Bulgaria HD",
+                "MAX Sport 4 Bulgaria HD",
+                "MAX Sport 4 Bulgaria HD",
+                "MAX Sport 4 Bulgaria HD",
+                "Megogo Futbol 1",
+                "Nova Sport 4 Czech HD",
+                "Nova Sport 4 Czech HD",
+                "Premier Sports 1 Ireland HD",
+                "Premier Sports 1 UK HD",
+                "Premier Sports GB Player HD",
+                "Prima Sport RO 1 HD",
+                "Prima Sport RO 1 HD",
+                "Prima Sport RO 1 HD",
+                "S Sport 1 Türkiye HD",
+                "S Sport+ Streaming",
+                "Setanta Sports Qazaqstan HD",
+                "Sport TV Azerbaijan",
+                "Spíler 2 TV Hungary HD",
+                "Spíler 2 TV Hungary HD",
+                "Spíler 2 TV Hungary HD",
+                "Spíler 2 TV Hungary HD",
+                "SuperSport LaLiga HD",
+                "SuperSport LaLiga HD",
+                "TSN Malta 4 HD",
+                "TV2 Play Norge",
+                "ViaPlay Norge HD",
+                "Ziggo Sport 2",
+                "Zor TV Uzbekistan",
+                "Zor TV Uzbekistan"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Arsenal FC - Manchester City",
+          "kick_utc": 1795969800,
+          "time": "29/11 11:30 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Telemundo",
+                "USA Network",
+                "DAZN Canada"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Arsenal vs Manchester City",
+          "kick_utc": 1795966200,
+          "time": "29/11 10:30 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Sky Sports Ultra HDR",
+                "Sky Sports Main Event",
+                "Sky Sports Premier League"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "Arsenal vs Manchester City",
+          "kick_utc": 1795969800,
+          "time": "29/11 11:30 PM",
+          "tv_channels": [
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Dazn 1 Portugal"
+              ]
+            },
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "DAZN Portugal",
+                "DAZN Canada",
+                "Cytavision Sports 3 HD",
+                "Diema Sport 2 HD",
+                "Sky Sport Top Event HD",
+                "TSN Malta 2 HD",
+                "V Sport Premium HD",
+                "VOYO Pro TV Romania",
+                "Sky Go UK",
+                "TVNet Sport Azerbaijan",
+                "beIN Connect MENA",
+                "Setanta Sports Ukraine HD",
+                "M+ Liga de Campeones HD",
+                "Nova Sports Premier League HD",
+                "See Dansk HD",
+                "Sky Sports Main Event HD",
+                "ViaPlay Norge HD",
+                "Canal+ Sport 3 Afrique HD",
+                "Premier Sports 2 Mongolia HD",
+                "Cytavision Sports PPV 3 HD",
+                "ESPN 1 Brazil HD",
+                "DAZN 1 Espana HD",
+                "Setanta Sports 1 Eurasia HD",
+                "Canal+ Sport Cesko HD",
+                "DAZN 1 Portugal HD",
+                "Arena Premium 1 Srbija HD",
+                "Premier League+",
+                "NOW Sports HK 1 4K",
+                "beIN Sports MENA 1 HD",
+                "Canal+ Live 1 France HD",
+                "Play Sports 1 Belgium",
+                "SÝN Sport 1 Ísland HD",
+                "M+ #Vamos Bar 1",
+                "ViaPlay Danmark HD",
+                "beIN Connect Türkiye",
+                "SuperSport Kickoff HD",
+                "Sky UK Ultra HD 1",
+                "Sky Sport Arena Italia HD",
+                "Arena Sport 1 Slovenija HD",
+                "M+ Vamos 1 España HD",
+                "Spíler 1 TV Hungary HD",
+                "ViaPlay Sverige HD",
+                "DAZN España",
+                "SuperSport Premier League HD",
+                "Arena M1 Premium MKD HD",
+                "Idman TV HD",
+                "Astro Sports UHD",
+                "Arena Sport 1 Hrvatska HD",
+                "beIN Sports MENA English 1 HD",
+                "Coupang Play OTT",
+                "Hub Premier 1 HD",
+                "Sky Sport Premier League DE HD",
+                "Sky Sports Premier League HD",
+                "ViaPlay Nederland HD",
+                "Cytavision Sports 4K 1 UHD",
+                "Sky Sport 8 NZ HD",
+                "Sky Sports Main Event UHD",
+                "ViaPlay Suomi HD",
+                "DAZN 1 Bar Espana",
+                "Monomax Streaming",
+                "Arena Sport 2 BiH HD"
+              ]
+            },
+            {
+              "country": "NowTV",
+              "channels": [
+                "Hub Premier 1",
+                "Now Sports Premier League 1",
+                "Now Sports Premier League 2",
+                "Now Sports 4K 1",
+                "Now Sports Premier League TV"
+              ]
+            }
+          ],
+          "source": "hubsport"
+        },
+        {
+          "league": "Serie A",
+          "match": "Roma vs Monza",
+          "kick_utc": 1795968000,
+          "time": "29/11 11:00 PM",
           "tv_channels": [
             {
               "country": "Wheresthematch",
@@ -298,25 +1170,333 @@
           "source": "wheresthematch"
         },
         {
-          "league": "La Liga",
-          "match": "Real Madrid vs Deportivo Alaves",
-          "kick_utc": 1795892400,
-          "time": "29/11 02:00 AM",
+          "league": "Serie A",
+          "match": "Roma - Monza",
+          "kick_utc": 1795971600,
+          "time": "30/11 12:00 AM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "DAZN Canada",
+                "Peacock Premium USA",
+                "Match 4 Hungary HD",
+                "Prima Sport RO 5 HD",
+                "TLN",
+                "Cytavision Sports 4 HD",
+                "Arena Sport 3 Slovenija HD",
+                "MAX Sport 3 Bulgaria HD",
+                "Megogo Futbol 2",
+                "DAZN Belgium",
+                "TV4 Sportkanalen HD",
+                "DAZN 2 Belgium",
+                "Sky Sport 251 Italia HD",
+                "S Sport+ Streaming",
+                "TSN Malta 3 HD",
+                "Sport TV3 Portugal HD",
+                "Eleven Sports 2 Polska HD",
+                "DAZN Ireland",
+                "Paramount+",
+                "MTV Katsomon+",
+                "Sport 1 Czechia HD",
+                "TV2 Play Danmark",
+                "TV4 Play Sverige",
+                "DAZN Italia",
+                "Arena Premium 2 BiH HD",
+                "MATCH! Futbol 1 HD",
+                "DAZN Great Britain",
+                "DAZN France",
+                "Ziggo Sport 5",
+                "Magenta Hellas Sport 1 HD",
+                "Sport TV Belarus",
+                "Sky Sport Calcio HD",
+                "beIN Sports Australia 3 HD",
+                "Arena Sport 3 Hrvatska HD",
+                "DAZN España",
+                "ART Motion Sport 2 HD",
+                "DAZN Deutsch",
+                "VG+ Sport Norge",
+                "Paramount+ USA",
+                "SuperSport Football HD",
+                "Tring Sport 1 HD",
+                "Digi Sport",
+                "NBC Universo",
+                "Arena Sport 1 Srbija HD"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Bundesliga",
+          "match": "Borussia Dortmund vs Bayer Leverkusen",
+          "kick_utc": 1795973400,
+          "time": "30/11 12:30 AM",
           "tv_channels": [
             {
               "country": "Wheresthematch",
               "channels": [
-                "Disney+"
+                "Amazon Prime Video PPV"
               ]
             }
           ],
           "source": "wheresthematch"
         },
         {
+          "league": "Bundesliga",
+          "match": "Borussia Dortmund - Bayer Leverkusen",
+          "kick_utc": 1795977000,
+          "time": "30/11 01:30 AM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "DAZN Portugal",
+                "DAZN Canada",
+                "Diema Sport 3 HD",
+                "Setanta Sports Ukraine HD",
+                "M+ Liga de Campeones HD",
+                "Premier Sports 5 Mongolia HD",
+                "Tring Sport 4 HD",
+                "beIN Sports France 2 HD",
+                "DAZN 3 Portugal HD",
+                "ViaPlay Norge HD",
+                "S Sport+ Streaming",
+                "Azam Sports 5 HD",
+                "Orange Fútbol 3 HD",
+                "OneSoccer",
+                "ZBC Channel 2",
+                "Setanta Sports 1 Eurasia HD",
+                "Prima Sport RO 3 HD",
+                "Nova Sports Prime Hellas HD",
+                "Canal+ Sport 5 Afrique",
+                "SporTV Brazil HD",
+                "Play Sports 2 Belgium",
+                "M+ #Vamos Bar 1",
+                "OneFootball",
+                "ViaPlay Danmark HD",
+                "Fandango",
+                "Peacock ES",
+                "Sport TV Belarus",
+                "Sky Sport Arena Italia HD",
+                "Sport TV 2 Azerbaijan",
+                "V Sport Football HD",
+                "Arena Premium 4 BiH HD",
+                "M+ Vamos 1 España HD",
+                "Okko Futbol HD",
+                "ViaPlay Sverige HD",
+                "TSN Malta 5 HD",
+                "Idman TV HD",
+                "DAZN Deutsch",
+                "ViaPlay Ísland HD",
+                "Sport TV2 Slovenija",
+                "Eleven Sports 3 Polska HD",
+                "Digi Sport 2 Romania HD",
+                "ViaPlay Nederland HD",
+                "DAZN 1 Bar Deutsch HD",
+                "ViaPlay Suomi HD",
+                "Arena Premium 4 Srbija HD",
+                "TV3 MAX Dansk HD",
+                "Nova Sport 3 Czech HD",
+                "Prime Video UK PPV"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Brighton vs Newcastle United",
+          "kick_utc": 1795957500,
+          "time": "29/11 08:05 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Sky Sports Premier League",
+                "Sky Sports Ultra HDR"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "Fulham vs Bournemouth AFC",
+          "kick_utc": 1795957500,
+          "time": "29/11 08:05 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Sky Sports+"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "Sunderland vs Tottenham Hotspur",
+          "kick_utc": 1795957500,
+          "time": "29/11 08:05 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Sky Sports Ultra HDR",
+                "Sky Sports Main Event"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "SUNDERLAND vs TOTTENHAM HOTSPUR",
+          "kick_utc": 1795961100,
+          "time": "29/11 09:05 PM",
+          "tv_channels": [
+            {
+              "country": "NowTV",
+              "channels": [
+                "Hub Premier 1",
+                "Now Sports Premier League 1",
+                "Now Sports Premier League TV"
+              ]
+            }
+          ],
+          "source": "nowtv"
+        },
+        {
+          "league": "La Liga",
+          "match": "Deportivo La Coruna vs Barcelona",
+          "kick_utc": 1795961700,
+          "time": "29/11 09:15 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Premier Sports 1"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Serie A",
+          "match": "Como vs Juventus",
+          "kick_utc": 1795977900,
+          "time": "30/11 01:45 AM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "DAZN",
+                "TNT Sports 1",
+                "HBO Max"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Ligue 1",
+          "match": "Simulcast",
+          "kick_utc": 1795895100,
+          "time": "29/11 02:45 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Ligue1+ France"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "Ligue 1",
+          "match": "Le Havre  vs Strasbourg",
+          "kick_utc": 1795895100,
+          "time": "29/11 02:45 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Ligue1+ 5 France",
+                "Event SD Stream",
+                "Sport TV5 Portugal",
+                "Arena Sport 3 Serbia",
+                "beIN Sports HD 9",
+                "Ligue1+ 5 France",
+                "Backup Stream"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "Ligue 1",
+          "match": "Le Mans  vs Lille",
+          "kick_utc": 1795895100,
+          "time": "29/11 02:45 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Ligue1+ 4 France",
+                "Event SD Stream",
+                "Arena Sport 1 Serbia",
+                "Eleven Sports 4 Poland",
+                "V Sport Football",
+                "beIN Sports HD 5",
+                "Ligue1+ 4 France"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "Ligue 1",
+          "match": "Nice  vs Troyes",
+          "kick_utc": 1795895100,
+          "time": "29/11 02:45 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Ligue1+ 6 France",
+                "Event SD Stream",
+                "Arena Sport 2 Serbia",
+                "beIN Sports HD 7",
+                "beIN SPORTS XTRA",
+                "Ligue1+ 6 France"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "Premier League",
+          "match": "Brighton and Hove Albion vs Newcastle United",
+          "kick_utc": 1795961100,
+          "time": "29/11 09:05 PM",
+          "tv_channels": [
+            {
+              "country": "NowTV",
+              "channels": [
+                "Hub Premier 2"
+              ]
+            }
+          ],
+          "source": "nowtv"
+        },
+        {
           "league": "Tennis",
           "match": "Davis Cup",
-          "kick_utc": 1795860000,
-          "time": "28/11 05:00 PM",
+          "kick_utc": 1795957200,
+          "time": "29/11 08:00 PM",
           "tv_channels": [
             {
               "country": "Wheresthematch",
@@ -329,62 +1509,14 @@
         },
         {
           "league": "Tennis",
-          "match": "Asii Tenisului",
-          "kick_utc": 1795838400,
-          "time": "28/11 11:00 AM",
-          "tv_channels": [
-            {
-              "country": "Hubsport",
-              "channels": [
-                "Digi Sport 4 Hd Romania",
-                "Digi Sport 4 Romania"
-              ]
-            }
-          ],
-          "source": "hubsport"
-        },
-        {
-          "league": "Tennis",
-          "match": "Tenis: Cupa Davis Semifinale",
-          "kick_utc": 1795842000,
-          "time": "28/11 12:00 PM",
-          "tv_channels": [
-            {
-              "country": "Hubsport",
-              "channels": [
-                "Digi Sport 4 Hd Romania",
-                "Digi Sport 4 Romania"
-              ]
-            }
-          ],
-          "source": "hubsport"
-        },
-        {
-          "league": "Tennis",
           "match": "Coupe Davis 2026",
-          "kick_utc": 1795863600,
-          "time": "28/11 06:00 PM",
+          "kick_utc": 1795960800,
+          "time": "29/11 09:00 PM",
           "tv_channels": [
             {
               "country": "Hubsport",
               "channels": [
                 "Tva Sports 2 Hd"
-              ]
-            }
-          ],
-          "source": "hubsport"
-        },
-        {
-          "league": "Tennis",
-          "match": "2026 Davis Cup Tennis",
-          "kick_utc": 1795863600,
-          "time": "28/11 06:00 PM",
-          "tv_channels": [
-            {
-              "country": "Hubsport",
-              "channels": [
-                "TSN 4",
-                "TSN 4 Hd"
               ]
             }
           ],
