@@ -1,47 +1,5 @@
 [
   {
-    "Date": "2026-12-01",
-    "Time": "23:55",
-    "League": "Football",
-    "Matchup": "VFB Stuttgart vs Dynamo Dresden",
-    "Services": [
-      "Ziggo Sport 1",
-      "Ziggo Sport Kanaal 14"
-    ]
-  },
-  {
-    "Date": "2026-12-02",
-    "Time": "02:40",
-    "League": "Football",
-    "Matchup": "Bayern München vs Hertha BSC",
-    "Services": [
-      "Ziggo Sport 1",
-      "Ziggo Sport 3",
-      "Ziggo Sport Kanaal 14"
-    ]
-  },
-  {
-    "Date": "2026-12-02",
-    "Time": "02:55",
-    "League": "Football",
-    "Matchup": "Internazionale vs Genoa",
-    "Services": [
-      "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-12-02",
-    "Time": "03:00",
-    "League": "PREMIER LEAGUE",
-    "Matchup": "COVENTRY CITY vs IPSWICH TOWN",
-    "Services": [
-      "Hub Premier 1",
-      "Now Sports 4K 1",
-      "Now Sports Premier League 1",
-      "Now Sports Premier League TV"
-    ]
-  },
-  {
     "Date": "2026-12-02",
     "Time": "23:55",
     "League": "Football",
@@ -52,7 +10,7 @@
   },
   {
     "Date": "2026-12-03",
-    "Time": "01:00",
+    "Time": "00:55",
     "League": "Football",
     "Matchup": "Real Sociedad vs Real Madrid",
     "Services": [
@@ -171,7 +129,7 @@
   },
   {
     "Date": "2026-12-03",
-    "Time": "03:30",
+    "Time": "03:25",
     "League": "Football",
     "Matchup": "FC Barcelona vs Atlético Madrid",
     "Services": [
@@ -583,11 +541,85 @@
   },
   {
     "Date": "2026-12-08",
+    "Time": "02:25",
+    "League": "Emirates FA Cup 26/27",
+    "Matchup": "Round 2 vs Guiseley vs Notts County",
+    "Services": [
+      "Now Sports 651"
+    ]
+  },
+  {
+    "Date": "2026-12-08",
     "Time": "02:55",
     "League": "Football",
     "Matchup": "Sevilla FC vs Málaga CF",
     "Services": [
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-09",
+    "Time": "00:40",
+    "League": "Football",
+    "Matchup": "Villarreal CF vs Sabah",
+    "Services": [
+      "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-09",
+    "Time": "00:45",
+    "League": "Football",
+    "Matchup": "Viking vs Feyenoord",
+    "Services": [
+      "Ziggo Sport 1",
+      "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-09",
+    "Time": "02:55",
+    "League": "Football",
+    "Matchup": "Aston Villa vs Paris Saint-Germain",
+    "Services": [
+      "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-09",
+    "Time": "02:55",
+    "League": "Football",
+    "Matchup": "Bayern München vs Slavia Praag",
+    "Services": [
+      "Ziggo Sport 3"
+    ]
+  },
+  {
+    "Date": "2026-12-09",
+    "Time": "02:55",
+    "League": "Football",
+    "Matchup": "Manchester United vs RB Leipzig",
+    "Services": [
+      "Ziggo Sport 5"
+    ]
+  },
+  {
+    "Date": "2026-12-09",
+    "Time": "02:55",
+    "League": "Football",
+    "Matchup": "AS Roma vs Sporting CP",
+    "Services": [
+      "Ziggo Sport 6"
+    ]
+  },
+  {
+    "Date": "2026-12-09",
+    "Time": "03:00",
+    "League": "Football",
+    "Matchup": "FC Barcelona vs Manchester City",
+    "Services": [
+      "Ziggo Sport 1",
+      "Ziggo Sport Kanaal 14"
     ]
   }
 ]
