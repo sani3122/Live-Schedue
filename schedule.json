@@ -1,175 +1,429 @@
 {
-  "updated": "2026-12-03 20:44 VN",
+  "updated": "2026-12-04 16:17 VN",
   "days": {
-    "20261203": {
-      "date": "Thursday, 03/12",
+    "20261204": {
+      "date": "Friday, 04/12",
       "games": [
         {
           "league": "UEFA Champions League",
-          "match": "Kitchee vs Kuching City",
-          "kick_utc": 1796300100,
-          "time": "03/12 07:15 PM",
+          "match": "MC Alger vs Zamalek",
+          "kick_utc": 1796410800,
+          "time": "05/12 02:00 AM",
           "tv_channels": [
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "Astro Arena Bola HD",
-                "beIN Sports MENA 1 HD",
-                "beIN Sports MENA 1 HD",
-                "Nova Sport Bulgaria HD",
-                "Nova Sport Bulgaria HD",
-                "Nova Sport Bulgaria HD",
-                "Nova Sport Bulgaria HD",
-                "Nova Sport Bulgaria HD",
-                "Sport 1 Baltic",
-                "Sport 1 Ukraine",
-                "SportKlub 1 Hrvatska HD",
-                "SportKlub 1 Slovenija HD",
-                "YouTube: The AFC Hub"
+                "beIN Sports MENA 2 HD",
+                "beIN Sports MENA 2 HD"
               ]
             }
           ],
           "source": "livesportsontv"
         },
         {
-          "league": "UEFA Champions League",
-          "match": "Phnom Penh Crown vs Gangwon",
-          "kick_utc": 1796300100,
-          "time": "03/12 07:15 PM",
+          "league": "Bundesliga",
+          "match": "Bayern München - Paderborn",
+          "kick_utc": 1796412600,
+          "time": "05/12 02:30 AM",
           "tv_channels": [
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "beIN Sports MENA 2 HD",
-                "beIN Sports MENA 2 HD",
-                "Diema Sport 3 HD",
-                "Diema Sport 3 HD",
-                "Diema Sport 3 HD",
-                "Diema Sport 3 HD",
-                "Diema Sport 3 HD",
-                "Sport 2 Baltic",
-                "Sport 2 Ukraine",
-                "SportKlub 2 Hrvatska",
-                "SportKlub 2 Slovenija",
-                "TV Start Triumph HD",
-                "TV Start Triumph HD",
-                "YouTube: The AFC Hub"
+                "Fandango",
+                "Show more",
+                "NBC Universo",
+                "DAZN Canada",
+                "Peacock ES",
+                "TeleXitos"
+              ]
+            },
+            {
+              "country": "Daddylive",
+              "channels": [
+                "beIN Sports 3 Malaysia",
+                "Nova Sport 3 SK",
+                "Nova Sports 3 Greece",
+                "Digi Sport 2 Romania",
+                "DAZN CA",
+                "SporTV Brazil",
+                "Sky Sport Bundesliga 1",
+                "Sportklub 1 Croatia",
+                "See Denmark",
+                "Diema Sport 3 Bulgaria",
+                "V Sport Premium",
+                "Sky Sport Calcio 3",
+                "Arena 5 Premium Serbia",
+                "Nova Sport 3 CZ",
+                "beIN Sports 3 France",
+                "ŠTV 2 Slovenia",
+                "DAZN Eleven 1 Portugal",
+                "Sport 2 Israel",
+                "NBC UNIVERSO",
+                "Eleven Sports 2 Poland"
               ]
             }
           ],
           "source": "livesportsontv"
+        },
+        {
+          "league": "Bundesliga",
+          "match": "Bayern Munich vs Paderborn",
+          "kick_utc": 1796412600,
+          "time": "05/12 02:30 AM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Arena 4 Hungary HD",
+                "Arena 4 Hungary HD",
+                "BBC iPlayer",
+                "BBC iPlayer 4K",
+                "BBC Sport Website",
+                "beIN Sports 3 HD",
+                "beIN Sports Australia 1 HD",
+                "beIN Sports France 3 HD",
+                "beIN Sports France 3 HD",
+                "Canal+ Sport 1 Afrique HD",
+                "DAZN 1 Portugal HD",
+                "DAZN España",
+                "Diema Sport 3 HD",
+                "Diema Sport 3 HD",
+                "Diema Sport 3 HD",
+                "Diema Sport 3 HD",
+                "Diema Sport 3 HD",
+                "Eleven Sports 2 Polska HD",
+                "Eleven Sports 2 Polska HD",
+                "Fast Sports 1 Armenia",
+                "Idman TV HD",
+                "IRIB Varzesh HD",
+                "IRIB Varzesh HD",
+                "NBC Universo USA",
+                "Nova Sport 3 Czech HD",
+                "Nova Sport 3 Czech HD",
+                "Nova Sports 3 Cyprus HD",
+                "Nova Sports 3 Hellas HD",
+                "Okko Futbol HD",
+                "OneFootball",
+                "Persiana Sports 2 HD",
+                "Play Sports 1 Belgium",
+                "Premier Sports 5 Mongolia HD",
+                "Premier Sports 5 Mongolia HD",
+                "Prima Sport RO 3 HD",
+                "Prima Sport RO 3 HD",
+                "See Dansk HD",
+                "See Dansk HD",
+                "See Dansk HD",
+                "Setanta Sports 1 Eurasia HD",
+                "Setanta Sports 1 Eurasia HD",
+                "Setanta Sports 1 Eurasia HD",
+                "Setanta Sports 2 Georgia HD",
+                "Setanta Sports+ Ukraine HD",
+                "Sky Sport Bundesliga 1 HD",
+                "Sky Sport Bundesliga HD",
+                "Sky Sport Bundesliga UHD",
+                "Sky Sport Top Event HD",
+                "Sport TV Belarus",
+                "Sport TV Uzbekistan",
+                "Sport TV Uzbekistan",
+                "Sport TV2 Slovenija",
+                "SportKlub 1 Hrvatska HD",
+                "SporTV Brazil HD",
+                "ST World Football HD",
+                "ST World Football HD",
+                "ST World Football HD",
+                "Tring Sport 3 HD",
+                "TSN Malta 5 HD",
+                "V Sport Premium HD",
+                "V Sport+ Norge HD",
+                "V Sport+ Norge HD",
+                "ViaPlay 2 Urheilu HD",
+                "ViaPlay Danmark HD",
+                "ViaPlay Nederland HD",
+                "ViaPlay Norge HD",
+                "ViaPlay Suomi HD",
+                "ViaPlay Sverige HD",
+                "Viaplay TV Suomi HD",
+                "ViaPlay Ísland HD",
+                "YouTube: Bundesliga"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Serie A",
+          "match": "Bologna vs Roma",
+          "kick_utc": 1796409900,
+          "time": "05/12 01:45 AM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "DAZN"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Serie A",
+          "match": "Bologna - Roma",
+          "kick_utc": 1796413500,
+          "time": "05/12 02:45 AM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "DAZN Ireland",
+                "Peacock Premium USA",
+                "Prima Sport RO 2 HD",
+                "DAZN Italia",
+                "beIN Sports Australia 3 HD",
+                "MATCH! Futbol 1 HD",
+                "S Sport+ Streaming",
+                "TSN Malta 3 HD",
+                "TV2 Play Danmark",
+                "VG+ Sport Norge",
+                "Sport 1 Czechia HD",
+                "Magenta Hellas Sport 2 HD",
+                "DAZN Belgium",
+                "SuperSport Football HD",
+                "DAZN Canada",
+                "Fast Sports TV Armenia",
+                "Tring Sport 1 HD",
+                "ESPN 1 Brazil HD",
+                "Polsat Sport Premium 2 HD",
+                "DAZN España",
+                "MTV Urheilu 1 Suomi HD",
+                "MTV Katsomon+",
+                "DAZN 2 Belgium",
+                "Megogo Futbol 2",
+                "Persiana Sports 3 HD",
+                "MATCH! Russia HD",
+                "TV4 Play Sverige",
+                "MAX Sport 3 Bulgaria HD",
+                "TV2 Sport X Dansk HD",
+                "DAZN 1 Bar Deutsch HD",
+                "DAZN Great Britain",
+                "Eleven Sports 1 Polska HD",
+                "S Sport 2 Türkiye HD",
+                "Match 4 Hungary HD",
+                "Paramount+",
+                "Paramount+ USA",
+                "DAZN Deutsch",
+                "TV4 Fotboll HD",
+                "Q Sport League HD",
+                "Sport TV Azerbaijan",
+                "Sport TV2 Portugal HD",
+                "DAZN 1 Italia HD",
+                "SuperSport MáXimo 1 HD",
+                "Astro Football HD",
+                "DAZN France",
+                "Cytavision Sports 4 HD"
+              ]
+            },
+            {
+              "country": "Daddylive",
+              "channels": [
+                "ZONA DAZN Italy",
+                "Astro Football",
+                "Match TV Russia",
+                "ESPN Brazil",
+                "Eleven Sports 1 Poland",
+                "Match! Football 1 Russia",
+                "TV2 Sport X Denmark",
+                "DAZN IT",
+                "Sport 1 CZ",
+                "DAZN1 DE",
+                "SuperSport Football",
+                "Paramount+",
+                "TV4 Fotball",
+                "MAX Sport 3 Bulgaria",
+                "Arena 4 Premium Serbia",
+                "Polsat Sport Premium 2 Poland",
+                "Digi Sport 3 Romania",
+                "Sport TV2 Portugal",
+                "Ziggo Sport 2 NL",
+                "MagentaSport 2 Greece",
+                "Arena Sport 1 Croatia"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Ligue 1",
+          "match": "Toulouse vs Paris Saint Germain",
+          "kick_utc": 1796409900,
+          "time": "05/12 01:45 AM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Amazon Prime Video PPV",
+                "Ligue 1+"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Ligue 1",
+          "match": "Toulouse - PSG",
+          "kick_utc": 1796413500,
+          "time": "05/12 02:45 AM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "beIN Canada Espanol",
+                "beIN USA Espanol",
+                "beIN Canada",
+                "beIN USA"
+              ]
+            },
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Arena Sport 3 Croatia",
+                "Diema Sport Bulgaria",
+                "Eleven Sports 3 Poland",
+                "Sport TV3 Portugal",
+                "5Sport Israel",
+                "TV3 MAX Denmark",
+                "beIN SPORTS en Español",
+                "beIN Sports HD 2",
+                "Ligue1+ France",
+                "beIN SPORTS USA",
+                "ESPN2 Argentina",
+                "Nova Sport 4 CZ",
+                "Arena Sport 2 Serbia",
+                "V Sport Football",
+                "DAZN2 DE"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Bundesliga",
+          "match": "Bayern Munich vs SC Paderborn",
+          "kick_utc": 1796409000,
+          "time": "05/12 01:30 AM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Bundesliga YouTube",
+                "BBC iPlayer",
+                "BBC Sport Website"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
         },
         {
           "league": "Premier League",
-          "match": "Tottenham Hotspur vs Fulham",
-          "kick_utc": 1796328000,
-          "time": "04/12 03:00 AM",
+          "match": "Al Nasar 🇰🇼 vs Al Sulaibikhat 🇰🇼",
+          "kick_utc": 1796394000,
+          "time": "04/12 09:20 PM",
           "tv_channels": [
             {
-              "country": "Hubsport",
+              "country": "Daddylive",
               "channels": [
-                "Dazn 1 Portugal"
-              ]
-            },
-            {
-              "country": "LiveSportsOnTV",
-              "channels": [
-                "Setanta Sports 1 Eurasia HD",
-                "Idman TV HD",
-                "Spíler 1 TV Hungary HD",
-                "Sky Sports Main Event UHD",
-                "USA Network",
-                "SuperSport 2 Albania HD",
-                "Astro Premier League HD",
-                "Cytavision Sports 3 HD",
-                "ViaPlay Norge HD",
-                "Arena Premium 1 BiH HD",
-                "Sky Sport Italia 4K UHD",
-                "Canal+ Live 2 France HD",
-                "SuperSport MáXimo 1 HD",
-                "TeleXitos",
-                "Sky Go UK",
-                "DAZN Canada",
-                "VOYO Pro TV Romania",
-                "Sky Sport Premier League DE HD",
-                "Canal+ Extra 1 Polska HD",
-                "Sling TV",
-                "Sky UK Ultra HD 1",
-                "DAZN 1 Bar Espana",
-                "NBC Universo USA",
-                "ViaPlay TV+ Nederland",
-                "ViaPlay Suomi HD",
-                "ViaPlay Danmark HD",
-                "Premier League+",
-                "NBC Universo",
-                "Coupang Play OTT",
-                "DigiTurk 4K UHD",
-                "SÝN Sport 1 Ísland HD",
-                "Premier Sports 2 Mongolia HD",
-                "Canal+ Foot HD",
-                "beIN Sports Türkiye 3 HD",
-                "beIN MENA 4K UHD",
-                "Diema Sport 2 HD",
-                "beIN Connect MENA",
-                "Nova Sports Prime Hellas HD",
-                "SuperSport Premier League HD",
-                "Sky Sports Premier League HD",
-                "Arena Premium 5 Srbija HD",
-                "beIN Sports MENA English 1 HD",
-                "Sky Sport 2 Austria HD",
-                "DAZN 1 Espana HD",
-                "Play Sports 1 Belgium",
-                "Arena Sport 1 Slovenija HD",
-                "Sky Sport Top Event HD",
-                "DAZN España",
-                "ViaPlay 2 Urheilu HD",
-                "beIN Sports MENA 1 HD",
-                "Canal+ Sport Cesko HD",
-                "DAZN Portugal",
-                "NOW Sports HK 1 4K",
-                "DAZN 1 Portugal HD",
-                "Cytavision Sports 4K 1 UHD",
-                "Setanta Sports Ukraine HD",
-                "Monomax Streaming",
-                "ViaPlay Sverige HD",
-                "TSN Malta 2 HD",
-                "Sky Sport 8 NZ HD",
-                "Astro Grandstand HD",
-                "beIN Connect Türkiye",
-                "ViaPlay Nederland HD",
-                "V Sport Premier League HD",
-                "USA Network HD",
-                "Astro Sports UHD",
-                "See Dansk HD",
-                "Persiana Sport HD",
-                "SuperSport Grandstand HD",
-                "Cytavision Sports PPV 4 HD",
-                "V Sport Ultra 4K UHD",
-                "V Sport Premium HD",
-                "ESPN 1 Brazil HD",
-                "Sky Sports Main Event HD",
-                "Setanta Sports 1 Georgia HD",
-                "Sky Sport Deutsch UHD",
-                "Arena Sport 1 Hrvatska HD"
-              ]
-            },
-            {
-              "country": "NowTV",
-              "channels": [
-                "Now Sports 4K 1",
-                "Now Sports Premier League 2",
-                "Now Sports Premier League TV",
-                "Now Sports Premier League 1"
+                "KTV Sport"
               ]
             }
           ],
-          "source": "hubsport"
+          "source": "daddylive"
+        },
+        {
+          "league": "Premier League",
+          "match": "Al Qadsia 🇰🇼 vs Kazma 🇰🇼",
+          "kick_utc": 1796402100,
+          "time": "04/12 11:35 PM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "KTV Sport"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "Bundesliga",
+          "match": "Rheindorf Altach  vs Salzburg",
+          "kick_utc": 1796409000,
+          "time": "05/12 01:30 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Sky Sport Austria 1",
+                "Arena Sport 5 Serbia",
+                "Kanal 1 Xtra Slovakia"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "FA Cup",
+          "match": "Wimborne Town 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Bradford City 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "kick_utc": 1796412600,
+          "time": "05/12 02:30 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "TNT Sports 1 UK",
+                "Hub Premier 4",
+                "Nova Sport 2 CZ",
+                "Nova Sport Bulgaria"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "La Liga",
+          "match": "Deportivo Alavés  vs Espanyol",
+          "kick_utc": 1796414400,
+          "time": "05/12 03:00 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "M+ LALIGA TV",
+                "ESPN+ USA",
+                "beIN Sports Malaysia",
+                "Arena 2 Premium Serbia",
+                "Match! Football 2 Russia",
+                "Canal+ Sport 2 Poland",
+                "DAZN Eleven 2 Portugal",
+                "Canal+ Sport 6 Poland",
+                "MagentaSport 3 League Greece",
+                "Nova Sport 5 CZ",
+                "ESPN Deportes",
+                "ESPN3 Argentina",
+                "Nova Sport 5 SK",
+                "TV2 Sport Norway",
+                "MAX Sport 4 Bulgaria",
+                "SuperSport La Liga",
+                "beIN Sports HD 3",
+                "Sportklub 3 Croatia"
+              ]
+            }
+          ],
+          "source": "daddylive"
         },
         {
           "league": "Tennis",
           "match": "Grand Slam of Curling",
-          "kick_utc": 1796315400,
-          "time": "03/12 11:30 PM",
+          "kick_utc": 1796401800,
+          "time": "04/12 11:30 PM",
           "tv_channels": [
             {
               "country": "Hubsport",
@@ -190,8 +444,8 @@
         {
           "league": "Tennis",
           "match": "Grand Slam of Curling",
-          "kick_utc": 1796329800,
-          "time": "04/12 03:30 AM",
+          "kick_utc": 1796416200,
+          "time": "05/12 03:30 AM",
           "tv_channels": [
             {
               "country": "Hubsport",
@@ -212,28 +466,14 @@
         {
           "league": "Tennis",
           "match": "Grand Slam of Curling",
-          "kick_utc": 1796344200,
-          "time": "04/12 07:30 AM",
+          "kick_utc": 1796430600,
+          "time": "05/12 07:30 AM",
           "tv_channels": [
             {
               "country": "Hubsport",
               "channels": [
-                "Sportsnet 360 Hd"
-              ]
-            }
-          ],
-          "source": "hubsport"
-        },
-        {
-          "league": "Tennis",
-          "match": "DP World Tour - Golfe - Australian Open - Dia 2",
-          "kick_utc": 1796351400,
-          "time": "04/12 09:30 AM",
-          "tv_channels": [
-            {
-              "country": "Hubsport",
-              "channels": [
-                "Sport Tv2 Hd Portugal"
+                "Sportsnet One",
+                "Sportsnet One Hd"
               ]
             }
           ],
